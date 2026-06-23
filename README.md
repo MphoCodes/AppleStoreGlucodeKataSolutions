@@ -1,39 +1,29 @@
-![AppleStore](https://github.com/user-attachments/assets/cf75805b-e59b-4202-a1cc-10b1fdc67876)
+# Apple Store Kata Solutions in Kotlin
 
-<br />
+This fork converts the Apple Store kata solutions from the previous package layout into Kotlin/JVM knowledge and executable kata checks.
 
-# Apple Store: Design Patterns
+## What Is Included
 
-This is a collection of the classic design patterns applied to a single domain: the Apple Store.
+- 21 design-pattern solution folders under `DesignPatterns/`.
+- One Kotlin implementation file per pattern: `Example.kt`.
+- One Kotlin test file per pattern: `ExampleTest.kt`.
+- A lightweight test runner with no external test dependency.
+- Additional Kotlin idiom examples under `OtherPatterns/`.
 
-The goal is to offer a reference for applying these concepts within a specific domain and demonstrate how they can be integrated with SwiftUI view models.
+## Run Tests
 
-See the spreadsheet for an overview of how each element of each design pattern is applied to the Apple Store: https://reduced.to/yocrz
+```bash
+./scripts/run-kata-tests.sh
+```
 
-- [Abstract Factory](https://github.com/shaun-culver/AppleStore/blob/main/DesignPatterns/AppleStoreAbstractFactory/README.md)
-- [Adapter](https://github.com/shaun-culver/AppleStore/blob/main/DesignPatterns/AppleStoreAdapter/README.md)
-- [Bridge](https://github.com/shaun-culver/AppleStore/blob/main/DesignPatterns/AppleStoreBridge/README.md)
-- [Builder](https://github.com/shaun-culver/AppleStore/blob/main/DesignPatterns/AppleStoreBuilder/README.md)
-- [Chain of Responsibility](https://github.com/shaun-culver/AppleStore/blob/main/DesignPatterns/AppleStoreChainOfResponsibility/README.md)
-- [Command](https://github.com/shaun-culver/AppleStore/blob/main/DesignPatterns/AppleStoreCommand/README.md)
-- [Composite](https://github.com/shaun-culver/AppleStore/blob/main/DesignPatterns/AppleStoreComposite/README.md)
-- [Decorator](https://github.com/shaun-culver/AppleStore/blob/main/DesignPatterns/AppleStoreDecorator/README.md)
-- [Facade](https://github.com/shaun-culver/AppleStore/blob/main/DesignPatterns/AppleStoreFacade/README.md)
-- [Factory Method](https://github.com/shaun-culver/AppleStore/blob/main/DesignPatterns/AppleStoreFactoryMethod/README.md)
-- [Iterator](https://github.com/shaun-culver/AppleStore/blob/main/DesignPatterns/AppleStoreIterator/README.md)
-- [Mediator](https://github.com/shaun-culver/AppleStore/blob/main/DesignPatterns/AppleStoreMediator/README.md)
-- [Memento](https://github.com/shaun-culver/AppleStore/blob/main/DesignPatterns/AppleStoreMemento/README.md)
-- [Observer](https://github.com/shaun-culver/AppleStore/blob/main/DesignPatterns/AppleStoreObserver/README.md)
-- [Prototype](https://github.com/shaun-culver/AppleStore/blob/main/DesignPatterns/AppleStorePrototype/README.md)
-- [Proxy](https://github.com/shaun-culver/AppleStore/blob/main/DesignPatterns/AppleStoreProxy/README.md)
-- [Singleton](https://github.com/shaun-culver/AppleStore/blob/main/DesignPatterns/AppleStoreSingleton/README.md)
-- [State](https://github.com/shaun-culver/AppleStore/blob/main/DesignPatterns/AppleStoreState/README.md)
-- [Strategy](https://github.com/shaun-culver/AppleStore/blob/main/DesignPatterns/AppleStoreStrategy/README.md)
-- [Template Method](https://github.com/shaun-culver/AppleStore/blob/main/DesignPatterns/AppleStoreTemplateMethod/README.md)
-- [Visitor](https://github.com/shaun-culver/AppleStore/blob/main/DesignPatterns/AppleStoreVisitor/README.md)
+The script uses `kotlinc` from PATH when available. On this machine it also falls back to Android Studio's bundled compiler.
 
-<br />
+## Verify Conversion
 
-## References
+```bash
+./scripts/verify-kotlin-conversion.sh
+```
 
-- Design Patterns: Elements of Reusable Object-Oriented Software - Erich Gamma, Richard Helm, Ralph Johnson, John Vlissides
+## Learning Path
+
+See [KOTLIN_LEARNING_PATH.md](KOTLIN_LEARNING_PATH.md).
