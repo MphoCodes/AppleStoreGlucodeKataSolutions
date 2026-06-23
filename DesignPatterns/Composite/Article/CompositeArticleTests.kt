@@ -1,0 +1,8 @@
+package com.mphocodes.katas.composite.article
+
+import com.mphocodes.katas.testing.expectEquals
+
+fun compositeArticleTests() {
+    val bundle = Bundle("Starter", listOf(Product("iPhone", 999.0), Product("Case", 49.0)))
+    expectEquals(1048.0, bundle.price())
+}
